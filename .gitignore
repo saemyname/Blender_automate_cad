@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.blend1
+
+# drawings and working files stay out of this repository
+*.dwg
+*.dxf
+*.pdf
+DWG/
+blends/

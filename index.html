@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender_automate_cad</title>
+<link rel="stylesheet" href="app/app.css">
+<script>globalThis.process = { env: {}, argv: [] };</script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head>
+<body>
+<main id="drop">
+  <div class="row">
+    <div class="seg" id="examples" role="group" aria-label="examples"></div>
+    <label class="btn"><input type="file" id="file" accept=".svg,image/svg+xml" hidden>Upload SVG</label>
+    <span class="grow"></span>
+    <button class="btn" id="dlCage" type="button" disabled>Cage .json</button>
+    <button class="btn" id="dlGlb" type="button" disabled>Model .glb</button>
+    <a class="btn" href="template_fit/addon/frame_cage_import.zip" download>Blender add-on</a>
+  </div>
+
+  <div class="bench">
+    <div class="views" id="views"></div>
+    <div class="stage" id="stage">
+      <canvas id="c"></canvas>
+      <div class="status" id="status" role="status"></div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="seg" id="cam" role="group" aria-label="view"><button type="button" data-v="persp" aria-pressed="true">Angle</button><button type="button" data-v="front" aria-pressed="false">Front</button><button type="button" data-v="top" aria-pressed="false">Top</button><button type="button" data-v="side" aria-pressed="false">Side</button><button type="button" data-v="back" aria-pressed="false">Back</button></div>
+    <label class="chk"><input type="checkbox" id="draw" checked>Drawing</label>
+    <label class="chk"><input type="checkbox" id="tilt" checked>Lean</label>
+    <label class="chk"><input type="checkbox" id="wire">Wire</label>
+    <label class="chk"><input type="checkbox" id="cage">Cage</label>
+    <label class="chk"><input type="checkbox" id="lens" checked>Lenses</label>
+  </div>
+
+  <table id="table"><thead><tr><th>Distance to drawing</th><th>90%</th><th>Max</th></tr></thead><tbody></tbody></table>
+</main>
+<script type="module" src="app/app.js"></script>
+</body>
+</html>

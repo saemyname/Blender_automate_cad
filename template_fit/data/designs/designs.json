@@ -1,0 +1,14 @@
+{
+  "frame-a": { "title": "FRAME A", "picture": "square", "radius": 420, "sheet": 4.6, "reach": 3.0, "lean": 8, "pad": [4.5, 3.6],
+    "temple": { "width": 4.4, "length": 138, "bend": 96, "radius": 42, "drop": 0.010, "out": 1.0, "in": 13, "height": [[0, 9.0], [0.3, 7.6], [0.7, 6.4], [1, 6.0]] },
+    "finish": { "color": [0.015, 0.015, 0.018], "roughness": 0.08 } },
+  "frame-b": { "title": "FRAME B", "picture": "cateye", "radius": 380, "sheet": 3.8, "reach": 2.6, "lean": 9, "pad": [4.0, 3.4],
+    "temple": { "width": 3.8, "length": 136, "bend": 94, "radius": 38, "drop": 0.035, "out": 0.8, "in": 12, "height": [[0, 5.2], [0.25, 4.6], [0.68, 4.4], [0.9, 6.2], [1, 5.6]] },
+    "finish": { "color": [0.30, 0.012, 0.045], "roughness": 0.10 } },
+  "frame-c": { "title": "FRAME C", "picture": "tortoise", "radius": 440, "sheet": 4.8, "reach": 3.0, "lean": 7, "pad": [4.2, 3.6],
+    "temple": { "width": 4.6, "length": 140, "bend": 98, "radius": 44, "drop": 0.012, "out": 1.2, "in": 14, "height": [[0, 7.4], [0.3, 6.6], [0.7, 6.0], [0.9, 7.2], [1, 6.4]] },
+    "finish": { "color": [0.45, 0.14, 0.015], "dark": [0.035, 0.012, 0.006], "pattern": "tortoise", "scale": 6.5, "roughness": 0.10 } },
+  "frame-d": { "title": "FRAME D", "picture": "hexagon", "radius": 400, "sheet": 4.0, "reach": 2.8, "lean": 8, "pad": [4.2, 3.4],
+    "temple": { "width": 3.8, "length": 137, "bend": 95, "radius": 40, "drop": 0.008, "out": 0.9, "in": 12, "height": [[0, 6.0], [0.3, 5.0], [0.7, 4.6], [1, 4.8]] },
+    "finish": { "color": [0.95, 0.52, 0.60], "clear": 0.75, "roughness": 0.06 } }
+}
